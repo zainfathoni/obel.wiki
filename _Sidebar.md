@@ -1,2 +1,4 @@
 - [Home](/zainfathoni/obel/wiki)
+- **General**
+  - [Contributors](/zainfathoni/obel/wiki/General/Contributors)
 - [Contributing](/zainfathoni/obel/wiki/Contributing)
