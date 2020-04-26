@@ -12,5 +12,5 @@
 
 ## Contributing
 
-- [To the project](/zainfathoni/obel/CONTRIBUTING.md)
+- [To the project](CONTRIBUTING.md)
 - [To this wiki](/zainfathoni/obel/wiki/Contributing-to-this-wiki)
