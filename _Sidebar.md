@@ -3,6 +3,7 @@
 ## General
 
 - [Contributors](Contributors)
+- [Idea](Idea)
 
 ## Tech
 
