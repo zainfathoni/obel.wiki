@@ -2,15 +2,15 @@
 
 ## General
 
-- [Contributors](/zainfathoni/obel/wiki/Contributors)
+- [Contributors](Contributors)
 
 ## Tech
 
-- [UI Framework](/zainfathoni/obel/wiki/UI-Framework)
+- [UI Framework](UI-Framework)
 - React Hooks
 - Firebase
 
 ## Contributing
 
-- [To the project](CONTRIBUTING.md)
-- [To this wiki](/zainfathoni/obel/wiki/Contributing-to-this-wiki)
+- [To the project](/zainfathoni/obel/tree/master/CONTRIBUTING.md)
+- [To this wiki](Contributing-to-this-wiki)
